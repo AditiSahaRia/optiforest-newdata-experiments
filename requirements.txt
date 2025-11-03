@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+git+https://github.com/xiagll/OptIForest.git
